@@ -136,9 +136,35 @@ export default function Footer() {
           <p className="text-gray-500 text-[11px] leading-relaxed max-w-4xl mx-auto mb-2">
             ©2026 Niantic, Inc. ©2026 Pokémon. ©1995–2026 Nintendo / Creatures Inc. / GAME FREAK inc. Pokémon and Pokémon character names are trademarks of Nintendo. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries.
           </p>
-          <p className="text-gray-500 text-[11px] leading-relaxed max-w-4xl mx-auto">
+          <p className="text-gray-500 text-[11px] leading-relaxed max-w-4xl mx-auto mb-6">
             App Store is a service mark of Apple Inc. Android, Google Play and the Google Play logo are trademarks of Google LLC. During gameplay, please be aware of your surroundings and play safely.
           </p>
+          {/* 备案信息 */}
+          <div className="pt-4 border-t border-white/10">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
+              <a
+                href="https://beian.mps.gov.cn/#/query/webSearch?code=33011002018856"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-1 text-gray-400 text-xs hover:text-yellow-400 transition-colors"
+              >
+                <img
+                  src="https://pub-3a7bf207494a434e85542f309f1be09d.r2.dev/icons/%E5%A4%87%E6%A1%88%E5%9B%BE%E6%A0%87.png"
+                  alt="公安备案图标"
+                  className="w-4 h-4"
+                />
+                浙公网安备33011002018856号
+              </a>
+              <a
+                href="https://beian.miit.gov.cn/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-400 text-xs hover:text-yellow-400 transition-colors"
+              >
+                浙ICP备2026000882号-1
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </footer>

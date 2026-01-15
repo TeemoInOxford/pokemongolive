@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Pokémon GO - 即将来到中国大陆",
+  title: "Pokémon GO - 即将来到中国大陆（杭州忆梦沃龙互联网科技有限公司技术支持）",
   description: "Pokémon GO 即将来到中国大陆 - Coming Soon to Mainland China",
   icons: {
     icon: "/favicon.ico",
