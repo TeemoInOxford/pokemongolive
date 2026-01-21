@@ -74,21 +74,41 @@ export default function Header() {
                   className="text-white text-sm font-medium uppercase tracking-wide hover:text-yellow-400 transition-colors flex items-center"
                   data-testid="navbar.content.desktop.more-link"
                 >
-                  <span data-testid="navbar-item.link.label">More...</span>
+                  <span data-testid="navbar-item.link.label">More</span>
                 </Link>
                 {isMoreOpen && (
                   <div
-                    className="absolute top-full left-0 mt-2 w-40 bg-[#1a1a2e] rounded-lg shadow-xl py-2 border border-white/10"
+                    className="absolute top-full left-0 pt-2 w-48"
                     data-testid="navbar-item.subnav"
                   >
-                    <div data-testid="navbar-item.container">
-                      <Link
-                        href="/leaderboard"
-                        className="block px-4 py-2 text-white text-sm hover:bg-yellow-400/10 hover:text-yellow-400 transition-colors"
-                        data-testid="navbar-item.link-leaderboard"
-                      >
-                        <span data-testid="navbar-item.link.label">LEADERBOARD</span>
-                      </Link>
+                    <div className="bg-[#1a1a2e] rounded-lg shadow-xl py-2 border border-white/10">
+                      <div data-testid="navbar-item.container">
+                        <Link
+                          href="/account-valuation"
+                          className="block px-4 py-2 text-white text-sm hover:bg-yellow-400/10 hover:text-yellow-400 transition-colors"
+                          data-testid="navbar-item.link-account-valuation"
+                        >
+                          <span data-testid="navbar-item.link.label">账号估值</span>
+                        </Link>
+                      </div>
+                      <div data-testid="navbar-item.container">
+                        <Link
+                          href="/pokemon-photo"
+                          className="block px-4 py-2 text-white text-sm hover:bg-yellow-400/10 hover:text-yellow-400 transition-colors"
+                          data-testid="navbar-item.link-pokemon-photo"
+                        >
+                          <span data-testid="navbar-item.link.label">精灵合照</span>
+                        </Link>
+                      </div>
+                      <div data-testid="navbar-item.container">
+                        <Link
+                          href="/pokemon-mbti"
+                          className="block px-4 py-2 text-white text-sm hover:bg-yellow-400/10 hover:text-yellow-400 transition-colors"
+                          data-testid="navbar-item.link-pokemon-mbti"
+                        >
+                          <span data-testid="navbar-item.link.label">你的宝可梦MBTI</span>
+                        </Link>
+                      </div>
                     </div>
                   </div>
                 )}
@@ -172,14 +192,35 @@ export default function Header() {
                 </Link>
               </div>
             ))}
-            <div data-testid="navbar-item.container">
-              <Link
-                href="/leaderboard"
-                className="block py-3 text-white text-sm font-medium uppercase tracking-wide hover:text-yellow-400"
-                data-testid="navbar-item.link-leaderboard"
-              >
-                <span data-testid="navbar-item.link.label">LEADERBOARD</span>
-              </Link>
+            <div className="pt-2 border-t border-white/10 mt-2">
+              <p className="text-gray-400 text-xs uppercase tracking-wider mb-2">更多</p>
+              <div data-testid="navbar-item.container">
+                <Link
+                  href="/account-valuation"
+                  className="block py-2 text-white text-sm hover:text-yellow-400"
+                  data-testid="navbar-item.link-account-valuation"
+                >
+                  <span data-testid="navbar-item.link.label">账号估值</span>
+                </Link>
+              </div>
+              <div data-testid="navbar-item.container">
+                <Link
+                  href="/pokemon-photo"
+                  className="block py-2 text-white text-sm hover:text-yellow-400"
+                  data-testid="navbar-item.link-pokemon-photo"
+                >
+                  <span data-testid="navbar-item.link.label">精灵合照</span>
+                </Link>
+              </div>
+              <div data-testid="navbar-item.container">
+                <Link
+                  href="/pokemon-mbti"
+                  className="block py-2 text-white text-sm hover:text-yellow-400"
+                  data-testid="navbar-item.link-pokemon-mbti"
+                >
+                  <span data-testid="navbar-item.link.label">你的宝可梦MBTI</span>
+                </Link>
+              </div>
             </div>
             <div className="pt-2 border-t border-white/10 mt-2">
               <p className="text-gray-400 text-xs uppercase tracking-wider mb-2">Shop</p>
